@@ -1,0 +1,66 @@
+services:
+  - type: web
+    name: project-slate-482-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: MONGO_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: ADMIN_DEP
+        sync: false
+      - key: REDIS_HOST
+        sync: false
+      - key: REDIS_PORT
+        sync: false
+      - key: REDIS_PASSWORD
+        sync: false
+      - key: PROJECT_ID
+        sync: false
+      - key: CLIENT_EMAIL
+        sync: false
+      - key: PRIVATE_KEY
+        sync: false
+      - key: CLOUD_NAME
+        sync: false
+      - key: CLOUD_API_KEY
+        sync: false
+      - key: CLOUD_API_SECRET
+        sync: false
+      - key: REGION
+        sync: false
+      - key: ENDPOINT
+        sync: false
+      - key: ACCESS_KEY_ID
+        sync: false
+      - key: SECRET_ACCESS_KEY
+        sync: false
+      - key: GOOGLE_MAIL
+        sync: false
+      - key: GOOGLE_APP_PASSWORD
+        sync: false
+      - key: SECRET_MASTER_KEY
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: CWSAT_TEST_DATE
+        sync: false
+      - key: SMS_USERNAME
+        sync: false
+      - key: SMS_PASSWORD
+        sync: false
+      - key: COSEC_USERNAME
+        sync: false
+      - key: COSEC_PASSWORD
+        sync: false
+      - key: RAZORPAY_DEFAULT_KEY
+        sync: false
+      - key: RAZORPAY_DEFAULT_SECRET
+        sync: false

@@ -1,0 +1,12 @@
+**/node_modules/
+**/.next/
+**/.env
+**/.env.*
+**/.vercel/
+**/*.tsbuildinfo
+**/firebase_service_key.json
+**/.DS_Store
+backend/src/uploads/
+/cwneetoffline-accounts-app/
+/cwneetoffline-mobile/
+/cwneetoffline-web/
