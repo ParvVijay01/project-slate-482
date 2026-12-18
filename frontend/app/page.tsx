@@ -149,56 +149,50 @@ export default function AdminPanel() {
   //   fetchSessionYears();
   // }, []);
 
-  useEffect(() => {
-    const verify = async () => {
-      try {
-        // CALL BACKEND - browser automatically sends cookie
-        const [authenticated, batches, enrollmentDetails, sessionDetails] =
-          await Promise.all([
-            verfyToken(),
-            getAllBatches(),
-            getEnrollmentDetails(),
-            fetchAllSessionsAndCurrentSession(),
-          ]);
+  const verify = async () => {
+    try {
+      const [authenticated, batches, enrollmentDetails, sessionDetails] =
+        await Promise.all([
+          verfyToken(),
+          getAllBatches(),
+          getEnrollmentDetails(),
+          fetchAllSessionsAndCurrentSession(),
+        ]);
 
-        dispatch(
-          setAuthState({
-            ...authenticated.user,
-            isAuthenticated: true,
-          }),
-        );
-        dispatch(setSessionDataBaseManager(sessionDetails.data));
-        dispatch(setWebSettings(sessionDetails.data.websettings));
-
-        console.log(
-          "WEB EXAM CENTERS",
-          sessionDetails.data.websettings.exam_centers,
-        );
-
-        dispatch(setBatches(batches.data));
-        dispatch(setBaseDiscounts(enrollmentDetails?.data?.data?.BD));
-
-        // dispatch(setBatches({ batches }));
-      } catch (err) {
-        dispatch(
-          setAuthState({
-            isAuthenticated: false,
-            userName: "",
-            role: "",
-            email: "",
-            phone: "",
-            token: "",
-          }),
-        );
-      }
-
+      dispatch(
+        setAuthState({
+          ...authenticated.user,
+          isAuthenticated: true,
+        }),
+      );
+      dispatch(setSessionDataBaseManager(sessionDetails.data));
+      dispatch(setWebSettings(sessionDetails.data.websettings));
+      dispatch(setBatches(batches.data));
+      dispatch(setBaseDiscounts(enrollmentDetails?.data?.data?.BD));
+    } catch (err) {
+      dispatch(
+        setAuthState({
+          isAuthenticated: false,
+          userName: "",
+          role: "",
+          email: "",
+          phone: "",
+          token: "",
+        }),
+      );
+    } finally {
       setIsLoading(false);
-    };
+    }
+  };
 
+  useEffect(() => {
     verify();
   }, []);
 
-  const handleLoginSuccess = () => {};
+  const handleLoginSuccess = () => {
+    setIsLoading(true);
+    void verify();
+  };
 
   // console.log(isAuthenticated);
 
