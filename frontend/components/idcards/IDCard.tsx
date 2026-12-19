@@ -228,7 +228,8 @@ const IDCard = () => {
           {/* LOGO */}
           <div className="flex justify-center">
             <img
-              src="/logo/Logo1.png"
+              src="/logo-placeholder-wide.png"
+              alt="Logo placeholder"
               style={{ height: "60px", objectFit: "contain" }}
             />
           </div>

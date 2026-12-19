@@ -322,7 +322,7 @@ const StudentRequests = () => {
 
       <!-- LOGO -->
       <div style="display: flex; justify-content: center;">
-        <img src="/logo/Logo1.png" style="height: 60px; object-fit: contain;" />
+        <img src="/logo-placeholder-wide.png" alt="Logo placeholder" style="height: 60px; object-fit: contain;" />
       </div>
 
       <!-- SESSION -->
@@ -1187,7 +1187,7 @@ const StudentRequests = () => {
                       width: `${selectedRequest.course === "cw-nts" ? 330 : 560}px`,
                       height: `${selectedRequest.course === "cw-nts" ? 430 : 780}px`,
                       // padding: "16px",
-                      backgroundImage: "url('/logo/id_bg_1.png')",
+                      backgroundImage: "url('/logo/id_bg.png')",
                       display: "flex",
                       flexDirection: "column",
                       gap: "5px",
@@ -1200,12 +1200,12 @@ const StudentRequests = () => {
                       <div className="w-[37%] flex justify-center items-center">
                         {" "}
                         <img
-                          src="/logo/Logo1.png"
+                          src="/logo-placeholder-wide.png"
                           style={{
                             height: `${selectedRequest.course === "cw-nts" ? "40px" : "75px"}`,
                             objectFit: "contain",
                           }}
-                          alt="Logo"
+                          alt="Logo placeholder"
                         />
                       </div>
                       <div className="w-[60%] bg-brand-n flex flex-row gap-3  justify-center items-center text-center p-2">

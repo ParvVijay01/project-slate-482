@@ -103,7 +103,7 @@ const GreenCardsView: React.FC<Props> = ({
         style={{
           width: `${CARD_WIDTH}px`,
           height: `${CARD_HEIGHT}px`,
-          backgroundImage: "url('/logo/id_bg_1.png')",
+          backgroundImage: "url('/logo/id_bg.png')",
           display: "flex",
           flexDirection: "column",
           gap: "5px",
@@ -116,12 +116,12 @@ const GreenCardsView: React.FC<Props> = ({
           <div className="w-[37%] flex justify-center items-center">
             {" "}
             <img
-              src="/logo/Logo1.png"
+              src="/logo-placeholder-wide.png"
               style={{
                 objectFit: "contain",
                 height: `${selectedRequest?.course?.toLowerCase() === "cw-nts" ? "45px" : "75px"}`,
               }}
-              alt="Logo"
+              alt="Logo placeholder"
             />
           </div>
           <div className="w-[60%] bg-brand-n flex flex-row gap-3  justify-center items-center text-center p-2">

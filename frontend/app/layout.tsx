@@ -7,7 +7,7 @@ import Providers from "./Providers";
 // import { Provider } from "@radix-ui/react-toast";
 
 export const metadata: Metadata = {
-  title: "Career will - Staff panel",
+  title: "Staff Panel",
   description: "Admin panel to manage students",
 };
 
@@ -19,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="icon" type="image/png" href="/logo/logo.png" />
+        <link rel="icon" type="image/png" href="/logo-placeholder.png" />
       </head>
       <body>
         <Providers>

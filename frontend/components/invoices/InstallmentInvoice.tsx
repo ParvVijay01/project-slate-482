@@ -288,10 +288,10 @@ const InstallmentInvoice: React.FC<Props> = ({
             <div className="text-center mb-3 flex flex-row justify-between items-center border-b-2 border-brand-n">
               <div className="flex justify-center flex-row ">
                 <img
-                  src="/logo/Logo1.png"
+                  src="/logo-placeholder-wide.png"
                   height="60"
                   width="120"
-                  alt="cw-logo-invoice"
+                  alt="Logo placeholder"
                   className="object-contain"
                   style={{
                     height:

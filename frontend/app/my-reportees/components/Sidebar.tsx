@@ -91,11 +91,11 @@ export function Sidebar() {
         >
           {!isCollapsed && (
             <Image
-              src="/logo/logo.svg"
-              alt="Logo"
+              src="/logo-placeholder.png"
+              alt="Logo placeholder"
               width={100}
               height={100}
-              className="rounded-full"
+              className="object-contain"
             />
           )}
         </div>

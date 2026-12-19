@@ -75,7 +75,7 @@ export const generateFormPDF = async (
 
   // === LOGO & HEADER TEXT ===
   try {
-    const logoBase64 = await loadImageAsBase64("/logo/Logo1.png");
+    const logoBase64 = await loadImageAsBase64("/logo-placeholder-wide.png");
     const logoSize = 40; // square logo
     doc.addImage(logoBase64, "PNG", marginLeft, 30, 70, logoSize);
   } catch (err) {
@@ -348,7 +348,7 @@ export const downloadFormPDF = async (
 
   // === LOGO & HEADER TEXT ===
   try {
-    const logoBase64 = await loadImageAsBase64("/logo/Logo1.png");
+    const logoBase64 = await loadImageAsBase64("/logo-placeholder-wide.png");
     const logoSize = 40; // square logo
     doc.addImage(logoBase64, "PNG", marginLeft, 30, 70, logoSize);
   } catch (err) {
@@ -609,7 +609,7 @@ export const printFormPDF = async (
 
   // === LOGO & HEADER TEXT ===
   try {
-    const logoBase64 = await loadImageAsBase64("/logo/Logo1.png");
+    const logoBase64 = await loadImageAsBase64("/logo-placeholder-wide.png");
     const logoSize = 50; // square logo
     doc.addImage(logoBase64, "PNG", marginLeft, 30, 140, logoSize);
   } catch (err) {

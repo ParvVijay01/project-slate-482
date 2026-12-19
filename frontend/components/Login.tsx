@@ -61,10 +61,10 @@ export function Login({ onLoginSuccess }: LoginProps) {
       <Card className="w-full max-w-md">
         <CardHeader className="text-center">
           <div className="flex items-center flex-col justify-center gap-2 mb-4">
-            <Image src="/logo/logo.svg" alt="Logo" width={100} height={100} />
+            <Image src="/logo-placeholder.png" alt="Logo placeholder" width={100} height={100} />
             <div>
               <CardTitle className="text-2xl font-bold text-gray-900">
-                Career Will
+                Staff Portal
               </CardTitle>
               <p className="text-sm text-gray-500">Student Management System</p>
             </div>

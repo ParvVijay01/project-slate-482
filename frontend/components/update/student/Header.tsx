@@ -47,8 +47,8 @@ const Header: React.FC<HeaderProps> = ({
 
             <div className="flex items-center space-x-3">
               <Image
-                src="/logo/logo.png"
-                alt="Logo"
+                src="/logo-placeholder.png"
+                alt="Logo placeholder"
                 width={40}
                 height={40}
                 className="rounded-md"
